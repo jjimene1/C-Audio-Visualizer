@@ -1,5 +1,5 @@
-#include "decode.hpp"
-#include "../peak.hpp"
+#include "../../audio/analysis/peak.hpp"
+#include "../../audio/decoder/decode.hpp"
 
 #include <array>
 #include <fstream>
@@ -57,7 +57,7 @@ void samples()
 void fixture()
 {
     // Fixed offsets are specific to this test file. Other WAVs can have extra chunks.
-    std::ifstream file("stereo.wav", std::ios::binary);
+    std::ifstream file("../../fixtures/stereo.wav", std::ios::binary);
     std::array<std::uint8_t, 76> buffer{};
     if (!file.read(reinterpret_cast<char*>(buffer.data()), buffer.size()))
         throw std::runtime_error("Cannot read all 76 bytes of stereo.wav");

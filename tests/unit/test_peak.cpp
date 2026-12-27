@@ -1,4 +1,4 @@
-#include "peak.hpp"
+#include "../../audio/analysis/peak.hpp"
 
 #include <initializer_list>
 #include <iostream>
